@@ -20,19 +20,19 @@ Les captures intégrées ci-dessous proviennent du lot de screenshots ajouté da
 
 ### Super Admin
 
-![Profil Super Admin](./assets/screenshots/WhatsApp%20Image%202026-05-13%20at%2013.53.57.jpeg)
+<img src="./assets/screenshots/WhatsApp%20Image%202026-05-13%20at%2013.53.57.jpeg" alt="Profil Super Admin" width="240" />
 
 ### Product Owner
 
-![Tableau de bord Product Owner](./assets/screenshots/WhatsApp%20Image%202026-05-13%20at%2014.46.54.jpeg)
+<img src="./assets/screenshots/WhatsApp%20Image%202026-05-13%20at%2014.46.54.jpeg" alt="Tableau de bord Product Owner" width="240" />
 
 ### Utilisateurs
 
-![Gestion des utilisateurs](./assets/screenshots/WhatsApp%20Image%202026-05-13%20at%2013.53.58.jpeg)
+<img src="./assets/screenshots/WhatsApp%20Image%202026-05-13%20at%2013.53.58.jpeg" alt="Gestion des utilisateurs" width="240" />
 
 ### Développeur
 
-![Tableau de bord Développeur](./assets/screenshots/WhatsApp%20Image%202026-05-13%20at%2015.09.07.jpeg)
+<img src="./assets/screenshots/WhatsApp%20Image%202026-05-13%20at%2015.09.07.jpeg" alt="Tableau de bord Développeur" width="240" />
 
 ## Fonctionnalités
 
